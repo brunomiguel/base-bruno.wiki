@@ -1,3 +1,5 @@
+The following list might not be up-to-date. Always confirm the current selection of packages in the [PKGBUILD](https://github.com/brunomiguel/base-bruno/blob/master/PKGBUILD) file.
+
 ## Included packages
 
 #### base
